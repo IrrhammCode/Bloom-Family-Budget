@@ -2,8 +2,6 @@
 
 **Bloom: Family Budget** is a comprehensive financial management application designed to empower families to master their finances. It combines intuitive budgeting tools with advanced AI integration to reduce mental load, optimize grocery spending, negotiate bills, and visualize long-term wealth accumulation.
 
-![Bloom App Banner](./assets/images/adaptive-icon.png)
-
 ## Overview
 
 Managing family finances involves more than just tracking expenses. Bloom addresses the cognitive burden of household management by integrating:
